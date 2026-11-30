@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T07:24:31.368Z",
+  "generated": "2026-11-30T06:07:28.950Z",
   "summary": {
     "labs": 84,
     "live": 74,
@@ -263,7 +263,7 @@
       "course": "Fund. Week 2",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:00",
+      "at": "11-30 06:00",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-19T15:48:51-04:00",
@@ -410,6 +410,13 @@
         {
           "kind": "image",
           "name": "library/eclipse-temurin",
+          "current": "25-jdk",
+          "suggested": null,
+          "held": null
+        },
+        {
+          "kind": "image",
+          "name": "library/eclipse-temurin",
           "current": "25-jdk-alpine",
           "suggested": null,
           "held": null
@@ -418,13 +425,6 @@
           "kind": "image",
           "name": "library/eclipse-temurin",
           "current": "25-jdk-alpine-3.24",
-          "suggested": null,
-          "held": null
-        },
-        {
-          "kind": "image",
-          "name": "library/eclipse-temurin",
-          "current": "25-jdk",
           "suggested": null,
           "held": null
         },
@@ -606,7 +606,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:01",
+      "at": "11-30 06:00",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -717,7 +717,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:01",
+      "at": "11-30 06:01",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -785,7 +785,7 @@
       "course": "No",
       "verdict": "UNPUBLISHED",
       "mins": 2,
-      "at": "11-29 06:04",
+      "at": "11-30 06:03",
       "lastPass": null,
       "lastFail": "08-22 03:46",
       "lastUpdated": "2026-08-21T04:05:50-04:00",
@@ -873,7 +873,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:02",
+      "at": "11-30 06:01",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-21T22:09:01-04:00",
@@ -1524,7 +1524,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:02",
+      "at": "11-30 06:02",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-21T11:58:42-04:00",
@@ -1551,7 +1551,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:02",
+      "at": "11-30 06:02",
       "lastPass": null,
       "lastFail": "19:34",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -1643,7 +1643,7 @@
       "course": "No",
       "verdict": "UNPUBLISHED",
       "mins": 2,
-      "at": "11-29 06:05",
+      "at": "11-30 06:05",
       "lastPass": null,
       "lastFail": "08-22 03:57",
       "lastUpdated": "2026-08-21T11:59:04-04:00",
@@ -1834,8 +1834,8 @@
       "lastPass": "11-29 06:11",
       "lastFail": "08-22 03:59",
       "lastUpdated": "2026-08-20T20:29:42-04:00",
-      "publishedAt": "2026-08-28T00:31:55.357084Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": []
@@ -1853,8 +1853,8 @@
       "lastPass": "11-29 06:18",
       "lastFail": "08-22 03:59",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:53:25.865800Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -1883,7 +1883,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:06",
+      "at": "11-30 06:03",
       "lastPass": null,
       "lastFail": "19:41",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -1914,8 +1914,8 @@
       "lastPass": "11-29 06:13",
       "lastFail": "08-22 04:02",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:39.816959Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -1941,8 +1941,8 @@
       "lastPass": "11-29 06:32",
       "lastFail": "10-04 06:52",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:09.136521Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -1975,8 +1975,8 @@
       "lastPass": "11-29 06:23",
       "lastFail": "08-22 04:02",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:33.073309Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": []
@@ -1994,8 +1994,8 @@
       "lastPass": "11-29 06:25",
       "lastFail": "09-20 06:53",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:51:51.143865Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2028,8 +2028,8 @@
       "lastPass": "11-29 06:41",
       "lastFail": "10-11 06:48",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:54:51.248625Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2069,8 +2069,8 @@
       "lastPass": "11-29 06:30",
       "lastFail": "10-11 06:38",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:53:19.546702Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": []
@@ -2088,8 +2088,8 @@
       "lastPass": "11-29 06:35",
       "lastFail": "11-13 01:49",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:53:22.559155Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2111,7 +2111,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:32",
+      "at": "11-30 06:03",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2163,8 +2163,8 @@
       "lastPass": "11-29 06:48",
       "lastFail": "11-22 06:47",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:53:31.837670Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2197,8 +2197,8 @@
       "lastPass": "11-29 06:42",
       "lastFail": "10-04 07:04",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:46.216867Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2227,7 +2227,7 @@
       "course": "MS Testing",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:41",
+      "at": "11-30 06:03",
       "lastPass": null,
       "lastFail": "20:03",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2265,8 +2265,8 @@
       "lastPass": "11-29 06:59",
       "lastFail": "10-11 06:58",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:54:38.816294Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2299,8 +2299,8 @@
       "lastPass": "11-29 06:53",
       "lastFail": "08-15 12:59",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:20.427482Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2322,7 +2322,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "11-29 06:48",
+      "at": "11-30 06:04",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2353,8 +2353,8 @@
       "lastPass": "11-29 06:57",
       "lastFail": "10-11 07:02",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:59.361448Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2387,8 +2387,8 @@
       "lastPass": "11-29 07:08",
       "lastFail": "08-16 08:52",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:11.880508Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": []
@@ -2406,8 +2406,8 @@
       "lastPass": "11-29 07:07",
       "lastFail": "08-15 11:11",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:53:45.924429Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": []
@@ -2425,8 +2425,8 @@
       "lastPass": "11-29 07:06",
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:53:13.259358Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2452,8 +2452,8 @@
       "lastPass": "11-29 07:19",
       "lastFail": "10-11 07:41",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:54:09.959564Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2493,8 +2493,8 @@
       "lastPass": "11-29 07:22",
       "lastFail": "10-04 07:38",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": "2026-09-18T02:52:06.026389Z",
-      "publishLagHours": 0,
+      "publishedAt": null,
+      "publishLagHours": null,
       "step": null,
       "error": null,
       "versions": [
@@ -2639,24 +2639,24 @@
       "title": "Container images",
       "ok": true,
       "summary": "32 resolve, 0 aging, 1 planted, 0 broken",
-      "durationMs": 1218
+      "durationMs": 1317
     },
     {
       "id": "charts",
       "title": "Helm chart versions",
       "ok": true,
       "summary": "48 pinned chart(s) checked, 0 problem(s)",
-      "durationMs": 4697
+      "durationMs": 4744
     },
     {
       "id": "links",
       "title": "Links in lab text",
       "ok": false,
-      "summary": "7 link(s) failed of 743",
-      "durationMs": 113676
+      "summary": "4 link(s) failed of 743",
+      "durationMs": 122690
     }
   ],
-  "depsGenerated": "2026-11-29T07:24:27.176Z",
+  "depsGenerated": "2026-11-30T06:07:27.723Z",
   "versions": [
     {
       "kind": "image",
@@ -2932,6 +2932,16 @@
     {
       "kind": "image",
       "name": "library/eclipse-temurin",
+      "current": "25-jdk",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "distillation"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/eclipse-temurin",
       "current": "25-jdk-alpine",
       "suggested": null,
       "held": null,
@@ -2953,16 +2963,6 @@
       "kind": "image",
       "name": "library/eclipse-temurin",
       "current": "25-jdk-alpine-3.24",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "distillation"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/eclipse-temurin",
-      "current": "25-jdk",
       "suggested": null,
       "held": null,
       "labs": [
@@ -3013,6 +3013,16 @@
     {
       "kind": "image",
       "name": "library/nginx",
+      "current": "1.28.0_alpines.21_slim",
+      "suggested": null,
+      "held": "planted: a krash lab breaks this on purpose and its own solution script repairs it",
+      "labs": [
+        "krash-elusive-app"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/nginx",
       "current": "1.14.2",
       "suggested": null,
       "held": "deployments: the \"before\" image of the rolling-update lesson; step 2 creates the Deployment on it",
@@ -3028,16 +3038,6 @@
       "held": "deployments: the \"after\" image the rollout moves to in step 5; step 7 then uses the 1.161 typo to show a FAILED rollout",
       "labs": [
         "deployments"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/nginx",
-      "current": "1.28.0_alpines.21_slim",
-      "suggested": null,
-      "held": "planted: a krash lab breaks this on purpose and its own solution script repairs it",
-      "labs": [
-        "krash-elusive-app"
       ]
     },
     {
@@ -3068,22 +3068,22 @@
     {
       "kind": "image",
       "name": "library/node",
+      "current": "16-alpine",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "krash-false-start"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/node",
       "current": "24",
       "suggested": null,
       "held": null,
       "labs": [
         "node-to-k8s",
         "rust-to-k8s"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/node",
-      "current": "16-alpine",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "krash-false-start"
       ]
     },
     {
@@ -3130,6 +3130,16 @@
     {
       "kind": "image",
       "name": "library/python",
+      "current": "3.14-slim",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "python"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/python",
       "current": "3.13.3-slim",
       "suggested": null,
       "held": null,
@@ -3138,16 +3148,6 @@
         "krash-invisible-barrier",
         "krash-perpetual-machine",
         "krash-scaling-stalemate"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/python",
-      "current": "3.14-slim",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "python"
       ]
     },
     {
@@ -3163,21 +3163,21 @@
     {
       "kind": "image",
       "name": "library/redis",
-      "current": "8-alpine",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "redis"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/redis",
       "current": "8.10-alpine",
       "suggested": null,
       "held": null,
       "labs": [
         "volumes"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/redis",
+      "current": "8-alpine",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "redis"
       ]
     },
     {
@@ -3251,5 +3251,5 @@
       ]
     }
   ],
-  "versionsGenerated": "2026-11-29T07:24:27.166Z"
+  "versionsGenerated": "2026-11-30T06:07:27.713Z"
 }
