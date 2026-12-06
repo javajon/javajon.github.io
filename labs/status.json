@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T06:07:30.689Z",
+  "generated": "2026-12-06T07:28:26.276Z",
   "summary": {
     "labs": 84,
     "live": 74,
@@ -1761,9 +1761,9 @@
       "users": 2363,
       "course": "Fund. Week 2",
       "verdict": "PASS",
-      "mins": 12,
-      "at": "11-29 06:05",
-      "lastPass": "11-29 06:05",
+      "mins": 11,
+      "at": "12-06 06:07",
+      "lastPass": "12-06 06:07",
       "lastFail": "09-06 06:40",
       "lastUpdated": "2026-11-16T16:31:24-05:00",
       "publishedAt": null,
@@ -1803,8 +1803,8 @@
       "course": "MS Testing",
       "verdict": "PASS",
       "mins": 8,
-      "at": "11-29 06:03",
-      "lastPass": "11-29 06:03",
+      "at": "12-06 06:09",
+      "lastPass": "12-06 06:09",
       "lastFail": "08-22 03:59",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
       "publishedAt": "2026-09-18T02:53:28.580363Z",
@@ -1830,8 +1830,8 @@
       "course": "Fund. Week 2",
       "verdict": "PASS",
       "mins": 11,
-      "at": "11-29 06:11",
-      "lastPass": "11-29 06:11",
+      "at": "12-06 06:15",
+      "lastPass": "12-06 06:15",
       "lastFail": "08-22 03:59",
       "lastUpdated": "2026-08-20T20:29:42-04:00",
       "publishedAt": "2026-08-28T00:31:55.357084Z",
@@ -1848,13 +1848,13 @@
       "users": 617,
       "course": "No",
       "verdict": "PASS",
-      "mins": 14,
-      "at": "11-29 06:18",
-      "lastPass": "11-29 06:18",
+      "mins": 15,
+      "at": "12-06 06:22",
+      "lastPass": "12-06 06:22",
       "lastFail": "08-22 03:59",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:53:25.865800Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -1883,7 +1883,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-06 06:03",
+      "at": "12-06 06:09",
       "lastPass": null,
       "lastFail": "19:41",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -1910,12 +1910,12 @@
       "course": "Fund. Week 2",
       "verdict": "PASS",
       "mins": 6,
-      "at": "11-29 06:13",
-      "lastPass": "11-29 06:13",
+      "at": "12-06 06:16",
+      "lastPass": "12-06 06:16",
       "lastFail": "08-22 04:02",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:39.816959Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -1937,12 +1937,12 @@
       "course": "MS Testing",
       "verdict": "PASS",
       "mins": 21,
-      "at": "11-29 06:32",
-      "lastPass": "11-29 06:32",
+      "at": "12-06 06:37",
+      "lastPass": "12-06 06:37",
       "lastFail": "10-04 06:52",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:09.136521Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -1970,13 +1970,13 @@
       "users": 1776,
       "course": "Intrm. Week 2",
       "verdict": "PASS",
-      "mins": 10,
-      "at": "11-29 06:23",
-      "lastPass": "11-29 06:23",
+      "mins": 6,
+      "at": "12-06 06:22",
+      "lastPass": "12-06 06:22",
       "lastFail": "08-22 04:02",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:33.073309Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": []
@@ -1989,13 +1989,13 @@
       "users": 497,
       "course": "MS Testing",
       "verdict": "PASS",
-      "mins": 7,
-      "at": "11-29 06:25",
-      "lastPass": "11-29 06:25",
+      "mins": 9,
+      "at": "12-06 06:31",
+      "lastPass": "12-06 06:31",
       "lastFail": "09-20 06:53",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:51:51.143865Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2023,13 +2023,13 @@
       "users": 2272,
       "course": "Intrm. Week 2",
       "verdict": "PASS",
-      "mins": 17,
-      "at": "11-29 06:41",
-      "lastPass": "11-29 06:41",
+      "mins": 16,
+      "at": "12-06 06:38",
+      "lastPass": "12-06 06:38",
       "lastFail": "10-11 06:48",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:54:51.248625Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2065,12 +2065,12 @@
       "course": "No",
       "verdict": "PASS",
       "mins": 4,
-      "at": "11-29 06:30",
-      "lastPass": "11-29 06:30",
+      "at": "12-06 06:35",
+      "lastPass": "12-06 06:35",
       "lastFail": "10-11 06:38",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:53:19.546702Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": []
@@ -2084,12 +2084,12 @@
       "course": "Fund. Week 1",
       "verdict": "PASS",
       "mins": 5,
-      "at": "11-29 06:35",
-      "lastPass": "11-29 06:35",
+      "at": "12-06 06:41",
+      "lastPass": "12-06 06:41",
       "lastFail": "11-13 01:49",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:53:22.559155Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2111,7 +2111,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-06 06:03",
+      "at": "12-06 06:37",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2159,12 +2159,12 @@
       "course": "Intrm. Week 2",
       "verdict": "PASS",
       "mins": 15,
-      "at": "11-29 06:48",
-      "lastPass": "11-29 06:48",
+      "at": "12-06 06:53",
+      "lastPass": "12-06 06:53",
       "lastFail": "11-22 06:47",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:53:31.837670Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2192,13 +2192,13 @@
       "users": 413,
       "course": "Fund. Week 2",
       "verdict": "PASS",
-      "mins": 7,
-      "at": "11-29 06:42",
-      "lastPass": "11-29 06:42",
+      "mins": 8,
+      "at": "12-06 06:47",
+      "lastPass": "12-06 06:47",
       "lastFail": "10-04 07:04",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:46.216867Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2227,7 +2227,7 @@
       "course": "MS Testing",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-06 06:03",
+      "at": "12-06 06:41",
       "lastPass": null,
       "lastFail": "20:03",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2260,13 +2260,13 @@
       "users": 1391,
       "course": "Fund. Week 2",
       "verdict": "PASS",
-      "mins": 17,
-      "at": "11-29 06:59",
-      "lastPass": "11-29 06:59",
+      "mins": 16,
+      "at": "12-06 06:59",
+      "lastPass": "12-06 06:59",
       "lastFail": "10-11 06:58",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:54:38.816294Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2295,12 +2295,12 @@
       "course": "Intrm. Week 1",
       "verdict": "PASS",
       "mins": 10,
-      "at": "11-29 06:53",
-      "lastPass": "11-29 06:53",
+      "at": "12-06 06:57",
+      "lastPass": "12-06 06:57",
       "lastFail": "08-15 12:59",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:20.427482Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2322,7 +2322,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-06 06:04",
+      "at": "12-06 06:53",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2348,13 +2348,13 @@
       "users": 1620,
       "course": "Fund. Week 2",
       "verdict": "PASS",
-      "mins": 8,
-      "at": "11-29 06:57",
-      "lastPass": "11-29 06:57",
+      "mins": 9,
+      "at": "12-06 07:03",
+      "lastPass": "12-06 07:03",
       "lastFail": "10-11 07:02",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:59.361448Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2383,12 +2383,12 @@
       "course": "No",
       "verdict": "PASS",
       "mins": 15,
-      "at": "11-29 07:08",
-      "lastPass": "11-29 07:08",
+      "at": "12-06 07:13",
+      "lastPass": "12-06 07:13",
       "lastFail": "08-16 08:52",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:11.880508Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": []
@@ -2402,12 +2402,12 @@
       "course": "MS Testing",
       "verdict": "PASS",
       "mins": 9,
-      "at": "11-29 07:07",
-      "lastPass": "11-29 07:07",
+      "at": "12-06 07:08",
+      "lastPass": "12-06 07:08",
       "lastFail": "08-15 11:11",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:53:45.924429Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": []
@@ -2420,13 +2420,13 @@
       "users": 3004,
       "course": "Fund. Week 2",
       "verdict": "PASS",
-      "mins": 7,
-      "at": "11-29 07:06",
-      "lastPass": "11-29 07:06",
+      "mins": 8,
+      "at": "12-06 07:11",
+      "lastPass": "12-06 07:11",
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:53:13.259358Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2448,12 +2448,12 @@
       "course": "Intrm. Week 2",
       "verdict": "PASS",
       "mins": 12,
-      "at": "11-29 07:19",
-      "lastPass": "11-29 07:19",
+      "at": "12-06 07:21",
+      "lastPass": "12-06 07:21",
       "lastFail": "10-11 07:41",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:54:09.959564Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2488,13 +2488,13 @@
       "users": 1465,
       "course": "Fund. Week 2",
       "verdict": "PASS",
-      "mins": 15,
-      "at": "11-29 07:22",
-      "lastPass": "11-29 07:22",
+      "mins": 14,
+      "at": "12-06 07:26",
+      "lastPass": "12-06 07:26",
       "lastFail": "10-04 07:38",
       "lastUpdated": "2026-09-17T22:51:25-04:00",
-      "publishedAt": null,
-      "publishLagHours": null,
+      "publishedAt": "2026-09-18T02:52:06.026389Z",
+      "publishLagHours": 0,
       "step": null,
       "error": null,
       "versions": [
@@ -2639,24 +2639,24 @@
       "title": "Container images",
       "ok": true,
       "summary": "32 resolve, 0 aging, 1 planted, 0 broken",
-      "durationMs": 1313
+      "durationMs": 1327
     },
     {
       "id": "charts",
       "title": "Helm chart versions",
       "ok": true,
       "summary": "48 pinned chart(s) checked, 0 problem(s)",
-      "durationMs": 4530
+      "durationMs": 4891
     },
     {
       "id": "links",
       "title": "Links in lab text",
       "ok": false,
       "summary": "7 link(s) failed of 743",
-      "durationMs": 129188
+      "durationMs": 117065
     }
   ],
-  "depsGenerated": "2026-12-06T06:07:29.205Z",
+  "depsGenerated": "2026-12-06T07:28:21.511Z",
   "versions": [
     {
       "kind": "image",
@@ -2893,6 +2893,16 @@
     {
       "kind": "image",
       "name": "library/busybox",
+      "current": "1.38.0",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "cdc-with-k8s"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/busybox",
       "current": "1.38",
       "suggested": null,
       "held": null,
@@ -2907,16 +2917,6 @@
         "krash-scaling-stalemate",
         "krash-silent-stats",
         "volumes"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/busybox",
-      "current": "1.38.0",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "cdc-with-k8s"
       ]
     },
     {
@@ -2983,21 +2983,21 @@
     {
       "kind": "image",
       "name": "library/golang",
-      "current": "1.27",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "kube-monkey"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/golang",
       "current": "1.26-alpine3.24",
       "suggested": null,
       "held": null,
       "labs": [
         "go"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/golang",
+      "current": "1.27",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "kube-monkey"
       ]
     },
     {
@@ -3068,6 +3068,16 @@
     {
       "kind": "image",
       "name": "library/node",
+      "current": "16-alpine",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "krash-false-start"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/node",
       "current": "24",
       "suggested": null,
       "held": null,
@@ -3090,26 +3100,6 @@
     {
       "kind": "image",
       "name": "library/node",
-      "current": "16-alpine",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "krash-false-start"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/node",
-      "current": "24.22.3-slim",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "cdc-with-k8s"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/node",
       "current": "24-slim",
       "suggested": null,
       "held": null,
@@ -3125,6 +3115,16 @@
       "held": null,
       "labs": [
         "tekton"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/node",
+      "current": "24.22.3-slim",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "cdc-with-k8s"
       ]
     },
     {
@@ -3163,21 +3163,21 @@
     {
       "kind": "image",
       "name": "library/redis",
-      "current": "8-alpine",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "redis"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/redis",
       "current": "8.10-alpine",
       "suggested": null,
       "held": null,
       "labs": [
         "volumes"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/redis",
+      "current": "8-alpine",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "redis"
       ]
     },
     {
@@ -3213,21 +3213,21 @@
     {
       "kind": "image",
       "name": "registry.k8s.io/echoserver",
-      "current": "1.10",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "first-cluster"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "registry.k8s.io/echoserver",
       "current": "1.9",
       "suggested": null,
       "held": "first-app: the \"before\" image of the rollout lesson; step 6 rolls to 1.10, then `kubectl replace -f echoserver.yaml` rolls BACK to this and asserts it",
       "labs": [
         "first-app"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "registry.k8s.io/echoserver",
+      "current": "1.10",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "first-cluster"
       ]
     },
     {
@@ -3251,5 +3251,5 @@
       ]
     }
   ],
-  "versionsGenerated": "2026-12-06T06:07:29.184Z"
+  "versionsGenerated": "2026-12-06T07:28:21.500Z"
 }
