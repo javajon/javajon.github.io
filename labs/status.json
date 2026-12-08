@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T06:08:08.256Z",
+  "generated": "2026-12-08T06:07:28.494Z",
   "summary": {
     "labs": 84,
     "live": 74,
@@ -215,7 +215,7 @@
           "kind": "image",
           "name": "ghcr.io/stefanprodan/podinfo",
           "current": "6.14.1",
-          "suggested": "6.17.0",
+          "suggested": "7.0.0",
           "held": null
         },
         {
@@ -263,7 +263,7 @@
       "course": "Fund. Week 2",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:00",
+      "at": "12-08 06:00",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-19T15:48:51-04:00",
@@ -410,7 +410,7 @@
         {
           "kind": "image",
           "name": "library/eclipse-temurin",
-          "current": "25-jdk-alpine-3.24",
+          "current": "25-jdk-alpine",
           "suggested": null,
           "held": null
         },
@@ -424,7 +424,7 @@
         {
           "kind": "image",
           "name": "library/eclipse-temurin",
-          "current": "25-jdk-alpine",
+          "current": "25-jdk-alpine-3.24",
           "suggested": null,
           "held": null
         },
@@ -606,7 +606,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:01",
+      "at": "12-08 06:00",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -717,7 +717,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:01",
+      "at": "12-08 06:01",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -785,7 +785,7 @@
       "course": "No",
       "verdict": "UNPUBLISHED",
       "mins": 2,
-      "at": "12-07 06:04",
+      "at": "12-08 06:04",
       "lastPass": null,
       "lastFail": "08-22 03:46",
       "lastUpdated": "2026-08-21T04:05:50-04:00",
@@ -873,7 +873,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:02",
+      "at": "12-08 06:01",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-21T22:09:01-04:00",
@@ -1524,7 +1524,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:02",
+      "at": "12-08 06:02",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-21T11:58:42-04:00",
@@ -1551,7 +1551,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:02",
+      "at": "12-08 06:02",
       "lastPass": null,
       "lastFail": "19:34",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -1643,7 +1643,7 @@
       "course": "No",
       "verdict": "UNPUBLISHED",
       "mins": 2,
-      "at": "12-07 06:05",
+      "at": "12-08 06:05",
       "lastPass": null,
       "lastFail": "08-22 03:57",
       "lastUpdated": "2026-08-21T11:59:04-04:00",
@@ -1883,7 +1883,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:03",
+      "at": "12-08 06:03",
       "lastPass": null,
       "lastFail": "19:41",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -1923,7 +1923,7 @@
           "kind": "image",
           "name": "ghcr.io/stefanprodan/podinfo",
           "current": "6.14.1",
-          "suggested": "6.17.0",
+          "suggested": "7.0.0",
           "held": null
         }
       ]
@@ -2111,7 +2111,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:03",
+      "at": "12-08 06:03",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2227,7 +2227,7 @@
       "course": "MS Testing",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:04",
+      "at": "12-08 06:04",
       "lastPass": null,
       "lastFail": "20:03",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2322,7 +2322,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-07 06:04",
+      "at": "12-08 06:04",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2639,24 +2639,24 @@
       "title": "Container images",
       "ok": true,
       "summary": "32 resolve, 0 aging, 1 planted, 0 broken",
-      "durationMs": 1261
+      "durationMs": 1705
     },
     {
       "id": "charts",
       "title": "Helm chart versions",
       "ok": true,
       "summary": "48 pinned chart(s) checked, 0 problem(s)",
-      "durationMs": 4565
+      "durationMs": 5040
     },
     {
       "id": "links",
       "title": "Links in lab text",
       "ok": false,
-      "summary": "8 link(s) failed of 743",
-      "durationMs": 127640
+      "summary": "7 link(s) failed of 743",
+      "durationMs": 108661
     }
   ],
-  "depsGenerated": "2026-12-07T06:08:06.923Z",
+  "depsGenerated": "2026-12-08T06:07:27.118Z",
   "versions": [
     {
       "kind": "image",
@@ -2695,7 +2695,7 @@
       "kind": "image",
       "name": "ghcr.io/stefanprodan/podinfo",
       "current": "6.14.1",
-      "suggested": "6.17.0",
+      "suggested": "7.0.0",
       "held": null,
       "labs": [
         "configmap-secret",
@@ -2893,6 +2893,16 @@
     {
       "kind": "image",
       "name": "library/busybox",
+      "current": "1.38.0",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "cdc-with-k8s"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/busybox",
       "current": "1.38",
       "suggested": null,
       "held": null,
@@ -2911,16 +2921,6 @@
     },
     {
       "kind": "image",
-      "name": "library/busybox",
-      "current": "1.38.0",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "cdc-with-k8s"
-      ]
-    },
-    {
-      "kind": "image",
       "name": "library/debian",
       "current": "13-slim",
       "suggested": null,
@@ -2932,7 +2932,7 @@
     {
       "kind": "image",
       "name": "library/eclipse-temurin",
-      "current": "25-jdk-alpine-3.24",
+      "current": "25-jdk-alpine",
       "suggested": null,
       "held": null,
       "labs": [
@@ -2952,21 +2952,21 @@
     {
       "kind": "image",
       "name": "library/eclipse-temurin",
-      "current": "21-jre-alpine",
+      "current": "25-jdk-alpine-3.24",
       "suggested": null,
       "held": null,
       "labs": [
-        "cdc-with-k8s"
+        "distillation"
       ]
     },
     {
       "kind": "image",
       "name": "library/eclipse-temurin",
-      "current": "25-jdk-alpine",
+      "current": "21-jre-alpine",
       "suggested": null,
       "held": null,
       "labs": [
-        "distillation"
+        "cdc-with-k8s"
       ]
     },
     {
@@ -2983,21 +2983,21 @@
     {
       "kind": "image",
       "name": "library/golang",
-      "current": "1.26-alpine3.24",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "go"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/golang",
       "current": "1.27",
       "suggested": null,
       "held": null,
       "labs": [
         "kube-monkey"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/golang",
+      "current": "1.26-alpine3.24",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "go"
       ]
     },
     {
@@ -3018,6 +3018,26 @@
       "held": "deployments: the \"before\" image of the rolling-update lesson; step 2 creates the Deployment on it",
       "labs": [
         "deployments"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/nginx",
+      "current": "1.16.1",
+      "suggested": null,
+      "held": "deployments: the \"after\" image the rollout moves to in step 5; step 7 then uses the 1.161 typo to show a FAILED rollout",
+      "labs": [
+        "deployments"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/nginx",
+      "current": "1.28.0_alpines.21_slim",
+      "suggested": null,
+      "held": "planted: a krash lab breaks this on purpose and its own solution script repairs it",
+      "labs": [
+        "krash-elusive-app"
       ]
     },
     {
@@ -3047,32 +3067,12 @@
     },
     {
       "kind": "image",
-      "name": "library/nginx",
-      "current": "1.28.0_alpines.21_slim",
-      "suggested": null,
-      "held": "planted: a krash lab breaks this on purpose and its own solution script repairs it",
-      "labs": [
-        "krash-elusive-app"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/nginx",
-      "current": "1.16.1",
-      "suggested": null,
-      "held": "deployments: the \"after\" image the rollout moves to in step 5; step 7 then uses the 1.161 typo to show a FAILED rollout",
-      "labs": [
-        "deployments"
-      ]
-    },
-    {
-      "kind": "image",
       "name": "library/node",
-      "current": "16-alpine",
+      "current": "24-slim",
       "suggested": null,
       "held": null,
       "labs": [
-        "krash-false-start"
+        "kotlin-to-k8s"
       ]
     },
     {
@@ -3089,16 +3089,6 @@
     {
       "kind": "image",
       "name": "library/node",
-      "current": "24-slim",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "kotlin-to-k8s"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/node",
       "current": "24",
       "suggested": null,
       "held": null,
@@ -3110,11 +3100,11 @@
     {
       "kind": "image",
       "name": "library/node",
-      "current": "24.4.0-alpine3.21",
+      "current": "16-alpine",
       "suggested": null,
       "held": null,
       "labs": [
-        "tekton"
+        "krash-false-start"
       ]
     },
     {
@@ -3129,15 +3119,12 @@
     },
     {
       "kind": "image",
-      "name": "library/python",
-      "current": "3.13.3-slim",
+      "name": "library/node",
+      "current": "24.4.0-alpine3.21",
       "suggested": null,
       "held": null,
       "labs": [
-        "krash-headed-for-trouble",
-        "krash-invisible-barrier",
-        "krash-perpetual-machine",
-        "krash-scaling-stalemate"
+        "tekton"
       ]
     },
     {
@@ -3148,6 +3135,19 @@
       "held": null,
       "labs": [
         "python"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/python",
+      "current": "3.13.3-slim",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "krash-headed-for-trouble",
+        "krash-invisible-barrier",
+        "krash-perpetual-machine",
+        "krash-scaling-stalemate"
       ]
     },
     {
@@ -3251,5 +3251,5 @@
       ]
     }
   ],
-  "versionsGenerated": "2026-12-07T06:08:06.912Z"
+  "versionsGenerated": "2026-12-08T06:07:27.105Z"
 }
