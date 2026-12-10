@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T06:07:28.517Z",
+  "generated": "2026-12-10T06:07:39.976Z",
   "summary": {
     "labs": 84,
     "live": 74,
@@ -249,7 +249,7 @@
           "kind": "image",
           "name": "curlimages/curl",
           "current": "8.21.0",
-          "suggested": "8.23.0",
+          "suggested": "8.24.0",
           "held": null
         }
       ]
@@ -263,7 +263,7 @@
       "course": "Fund. Week 2",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:00",
+      "at": "12-10 06:00",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-19T15:48:51-04:00",
@@ -606,7 +606,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:01",
+      "at": "12-10 06:00",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -665,7 +665,7 @@
           "kind": "image",
           "name": "curlimages/curl",
           "current": "8.21.0",
-          "suggested": "8.23.0",
+          "suggested": "8.24.0",
           "held": null
         }
       ]
@@ -717,7 +717,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:01",
+      "at": "12-10 06:01",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -730,7 +730,7 @@
           "kind": "image",
           "name": "curlimages/curl",
           "current": "8.21.0",
-          "suggested": "8.23.0",
+          "suggested": "8.24.0",
           "held": null
         }
       ]
@@ -785,7 +785,7 @@
       "course": "No",
       "verdict": "UNPUBLISHED",
       "mins": 2,
-      "at": "12-09 06:04",
+      "at": "12-10 06:04",
       "lastPass": null,
       "lastFail": "08-22 03:46",
       "lastUpdated": "2026-08-21T04:05:50-04:00",
@@ -873,7 +873,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:02",
+      "at": "12-10 06:01",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-21T22:09:01-04:00",
@@ -1524,7 +1524,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:02",
+      "at": "12-10 06:02",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-08-21T11:58:42-04:00",
@@ -1551,7 +1551,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:02",
+      "at": "12-10 06:02",
       "lastPass": null,
       "lastFail": "19:34",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -1643,7 +1643,7 @@
       "course": "No",
       "verdict": "UNPUBLISHED",
       "mins": 2,
-      "at": "12-09 06:05",
+      "at": "12-10 06:05",
       "lastPass": null,
       "lastFail": "08-22 03:57",
       "lastUpdated": "2026-08-21T11:59:04-04:00",
@@ -1883,7 +1883,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:03",
+      "at": "12-10 06:03",
       "lastPass": null,
       "lastFail": "19:41",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2111,7 +2111,7 @@
       "course": "No",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:03",
+      "at": "12-10 06:03",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2227,7 +2227,7 @@
       "course": "MS Testing",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:04",
+      "at": "12-10 06:03",
       "lastPass": null,
       "lastFail": "20:03",
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2322,7 +2322,7 @@
       "course": "Intrm. Week 1",
       "verdict": "NO-ACCESS",
       "mins": 0,
-      "at": "12-09 06:04",
+      "at": "12-10 06:04",
       "lastPass": null,
       "lastFail": null,
       "lastUpdated": "2026-09-17T22:49:24-04:00",
@@ -2335,7 +2335,7 @@
           "kind": "image",
           "name": "curlimages/curl",
           "current": "8.21.0",
-          "suggested": "8.23.0",
+          "suggested": "8.24.0",
           "held": null
         }
       ]
@@ -2639,24 +2639,24 @@
       "title": "Container images",
       "ok": true,
       "summary": "32 resolve, 0 aging, 1 planted, 0 broken",
-      "durationMs": 1294
+      "durationMs": 1304
     },
     {
       "id": "charts",
       "title": "Helm chart versions",
       "ok": true,
       "summary": "48 pinned chart(s) checked, 0 problem(s)",
-      "durationMs": 4675
+      "durationMs": 4866
     },
     {
       "id": "links",
       "title": "Links in lab text",
       "ok": false,
       "summary": "7 link(s) failed of 743",
-      "durationMs": 107044
+      "durationMs": 121045
     }
   ],
-  "depsGenerated": "2026-12-09T06:07:27.128Z",
+  "depsGenerated": "2026-12-10T06:07:38.636Z",
   "versions": [
     {
       "kind": "image",
@@ -2672,7 +2672,7 @@
       "kind": "image",
       "name": "curlimages/curl",
       "current": "8.21.0",
-      "suggested": "8.23.0",
+      "suggested": "8.24.0",
       "held": null,
       "labs": [
         "connectivity",
@@ -2893,6 +2893,16 @@
     {
       "kind": "image",
       "name": "library/busybox",
+      "current": "1.38.0",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "cdc-with-k8s"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/busybox",
       "current": "1.38",
       "suggested": null,
       "held": null,
@@ -2911,22 +2921,22 @@
     },
     {
       "kind": "image",
-      "name": "library/busybox",
-      "current": "1.38.0",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "cdc-with-k8s"
-      ]
-    },
-    {
-      "kind": "image",
       "name": "library/debian",
       "current": "13-slim",
       "suggested": null,
       "held": null,
       "labs": [
         "sidecar"
+      ]
+    },
+    {
+      "kind": "image",
+      "name": "library/eclipse-temurin",
+      "current": "21-jre-alpine",
+      "suggested": null,
+      "held": null,
+      "labs": [
+        "cdc-with-k8s"
       ]
     },
     {
@@ -2947,16 +2957,6 @@
       "held": null,
       "labs": [
         "distillation"
-      ]
-    },
-    {
-      "kind": "image",
-      "name": "library/eclipse-temurin",
-      "current": "21-jre-alpine",
-      "suggested": null,
-      "held": null,
-      "labs": [
-        "cdc-with-k8s"
       ]
     },
     {
@@ -3251,5 +3251,5 @@
       ]
     }
   ],
-  "versionsGenerated": "2026-12-09T06:07:27.114Z"
+  "versionsGenerated": "2026-12-10T06:07:38.626Z"
 }
